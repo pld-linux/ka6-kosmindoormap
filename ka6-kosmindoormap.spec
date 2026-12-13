@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kosmindoormap
 Summary:	A library for rendering multi-level OSM indoor maps
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	135cd11f5e05ba5d12e9ddf83158426d
+# Source0-md5:	e23b61dbeea332115cc11845fa255204
 URL:		https://community.kde.org/
 BuildRequires:	Qt6Gui-devel
 BuildRequires:	Qt6Network-devel >= 5.15.2
@@ -169,6 +169,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/AmenityListDelegate.qml
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/AmenitySearchDialog.qml
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/FloorLevelSelector.qml
+%{_libdir}/qt6/qml/org/kde/kosmindoormap/IndoorMapInfoSheet.qml
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/OSMElementInformationDialog.qml
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/OSMElementInformationDialogAddressDelegate.qml
 %{_libdir}/qt6/qml/org/kde/kosmindoormap/OSMElementInformationDialogImageDelegate.qml
